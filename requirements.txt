@@ -1,0 +1,57 @@
+# IoT Air Note - Dependencies Requirements
+
+## System Requirements
+- Node.js >= 16.0.0
+- npm >= 8.0.0
+- Windows 10/11 (for setup.bat)
+- Android/iOS device with Expo Go app
+
+## Serial Bridge Dependencies (Node.js)
+serialport@12.0.0
+@serialport/parser-readline@12.0.0
+ws@8.18.0
+
+## Frontend Dependencies (React Native/Expo)
+expo@~53.0.22
+react@19.0.0
+react-native@0.79.6
+@shopify/react-native-skia@^2.2.8
+react-native-gesture-handler@~2.24.0
+react-native-reanimated@3.19.1
+@expo/vector-icons@^14.1.0
+expo-router@~5.1.5
+
+## Development Dependencies
+@babel/core@^7.25.2
+@types/react@~19.0.10
+typescript@~5.8.3
+eslint@^9.25.0
+eslint-config-expo@~9.2.0
+
+## Optional Tools
+ngrok (for external access to local server)
+
+## Installation Commands
+
+### Serial Bridge
+cd serial-bridge
+npm install
+
+### Frontend  
+cd Frontend
+npm install
+
+## Verification Commands
+node --version (should be >= 16.0.0)
+npm --version (should be >= 8.0.0)
+expo --version (should be installed globally)
+
+## Port Requirements
+- Port 8080: WebSocket server (serial-bridge)
+- Port 8081/8082: HTTP control server (serial-bridge)  
+- Port 19000+: Expo development server (Frontend)
+
+## Hardware Requirements
+- Serial/USB port for IoT device connection
+- Minimum 4GB RAM
+- Android 6.0+ or iOS 11.0+ for mobile app
